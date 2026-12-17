@@ -1,0 +1,65 @@
+{
+  "fictional": true,
+  "records": [
+    {
+      "id": "r1",
+      "title": "River story recording (fictional example)",
+      "language_label": "Example Language A (fictional)",
+      "media_type": "audio",
+      "duration_sec": 1800,
+      "consent": "granted",
+      "access_level": "community",
+      "checksum": true,
+      "backup_copies": 3,
+      "recorded_year": 2024
+    },
+    {
+      "id": "r2",
+      "title": "Seasonal calendar notes (fictional example)",
+      "language_label": "Example Language B (fictional)",
+      "media_type": "text",
+      "duration_sec": 0,
+      "consent": "granted",
+      "access_level": "public",
+      "checksum": true,
+      "backup_copies": 2,
+      "recorded_year": 2023
+    },
+    {
+      "id": "r3",
+      "title": "Celebration songs session (fictional example)",
+      "language_label": "Example Language C (fictional)",
+      "media_type": "audio",
+      "duration_sec": 2700,
+      "consent": "pending",
+      "access_level": "restricted",
+      "checksum": false,
+      "backup_copies": 1,
+      "recorded_year": 2025
+    },
+    {
+      "id": "r4",
+      "title": "Trail place-names walk (fictional example)",
+      "language_label": "Example Language A (fictional)",
+      "media_type": "video",
+      "duration_sec": 1200,
+      "consent": "granted",
+      "access_level": "community",
+      "checksum": false,
+      "backup_copies": 2,
+      "recorded_year": 0
+    },
+    {
+      "id": "r5",
+      "title": "Seed-keeping interview (fictional example)",
+      "language_label": "Example Language B (fictional)",
+      "media_type": "audio",
+      "duration_sec": 1500,
+      "consent": "unknown",
+      "access_level": "restricted",
+      "checksum": true,
+      "backup_copies": 1,
+      "recorded_year": 2022
+    }
+  ]
+}
